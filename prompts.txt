@@ -1,0 +1,83 @@
+
+LAB 13 - AI PROMPTS DOCUMENTATION
+
+PROJECT NAME:
+TasteBite Restaurant Website
+
+PROMPT 1 - BUSINESS BRAND IDENTITY
+
+Create a modern and professional restaurant brand
+named TasteBite.
+
+The restaurant should represent fresh food,
+quality ingredients, customer satisfaction,
+and a friendly dining experience.
+
+Suggest a suitable tagline and brand identity.
+
+
+PROMPT 2 - WEBSITE CONTENT
+
+Generate professional website content for
+a restaurant named TasteBite.
+
+Include:
+1. Home page heading
+2. About restaurant section
+3. Menu section
+4. Contact section
+5. Footer content
+
+Use simple and attractive English.
+
+
+PROMPT 3 - FOOD DESCRIPTIONS
+
+Generate attractive and short descriptions
+for the following food items:
+
+1. Classic Burger
+2. Creamy Pasta
+3. Crispy Fries
+4. Special Pizza
+
+Descriptions should be suitable for
+a restaurant website.
+
+
+PROMPT 4 - CONTACT INFORMATION
+
+Generate sample contact details for
+a fictional restaurant in Karachi, Pakistan.
+
+Include:
+- Restaurant address
+- Phone number
+- Email address
+
+Clearly identify the details as examples.
+
+
+PROMPT 5 - WEBSITE DESIGN
+
+Suggest a responsive restaurant website design
+using HTML5, CSS3 and JavaScript.
+
+Include:
+- Navigation bar
+- Hero section
+- About section
+- Food menu
+- Contact form
+- Footer
+
+Use green, white and orange colors.
+
+
+AI TOOL:
+ChatGPT
+
+NOTE:
+AI-generated content was reviewed and
+modified for this educational project.
+All restaurant details are fictional.
